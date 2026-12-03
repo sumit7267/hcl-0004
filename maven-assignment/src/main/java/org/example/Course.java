@@ -15,7 +15,7 @@ public class Course {
     public void displayCourseDetails() {
         System.out.println("Course ID: " + courseId);
         System.out.println("Course Name: " + courseName);
-        System.out.println("Duration: " + durationMonths + " months");
+        System.out.println("Duration Months: " + durationMonths );
     }
 
     // Getters
